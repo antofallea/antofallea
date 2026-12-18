@@ -23,6 +23,9 @@
   <a href="https://github.com/antofallea/cyberdeck-pentest-os/actions/workflows/ci.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/antofallea/cyberdeck-pentest-os/ci.yml?style=for-the-badge&label=CyberDeck_CI&labelColor=06140c&color=00ff41" alt="CyberDeck CI" />
   </a>
+  <a href="https://github.com/antofallea/antonio-fallea-portfolio/actions/workflows/ci.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/antofallea/antonio-fallea-portfolio/ci.yml?style=for-the-badge&label=Portfolio_CI&labelColor=06140c&color=22d3aa" alt="Portfolio CI" />
+  </a>
   <a href="https://github.com/antofallea/ChronoWeave/actions/workflows/ci.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/antofallea/ChronoWeave/ci.yml?style=for-the-badge&label=ChronoWeave_CI&labelColor=06140c&color=00c835" alt="ChronoWeave CI" />
   </a>
@@ -77,7 +80,7 @@ flowchart TB
 
 | Project | Domain & Architecture | Stack & Verification |
 | :--- | :--- | :--- |
-| **[vaultcloud](https://github.com/antofallea/vaultcloud)** | Fully configurable personal self-hosted cloud with **real-time Linux disk discovery (`lsblk`) & live file migration**, **Email + Password auth (Argon2id + JWT)**, chunked resumable uploads, HTTP `206` video streaming, EXIF photo thumbnails, built-in **WireGuard X25519 VPN peer & QR code provisioning**, installable **Mobile PWA**, and dedicated **Flutter (Android & iOS)** app. | `Python` · `FastAPI` · `SQLite WAL` · `WireGuard VPN` · `Flutter` · `PWA` · `pytest` |
+| **[vaultcloud](https://github.com/antofallea/vaultcloud)** | Fully configurable personal self-hosted cloud with **real-time Linux disk discovery (`lsblk`) & live file migration**, **Email + Password auth (Argon2id + JWT)**, chunked resumable uploads, HTTP `206` video streaming, EXIF photo thumbnails, built-in **WireGuard X25519 VPN peer & QR code provisioning**, **Prometheus `/metrics` + Grafana stack** (571 req/s, 30.7ms p50 benchmark), installable **Mobile PWA**, and dedicated **Flutter (Android & iOS)** app. | `Python` · `FastAPI` · `SQLite WAL` · `WireGuard VPN` · `Prometheus` · `Docker` · `Flutter` · `pytest` |
 | **[cyberdeck-pentest-os](https://github.com/antofallea/cyberdeck-pentest-os)** | Modular Ubuntu/GNOME ethical hacking workstation and automated **Kali Linux KVM/QEMU/libvirt** virtualization lab (`virtiofs` sharing, SPICE one-click launcher with `flock` lock & TCP readiness checks, isolated `10.66.66.0/24` `pentest-lab` network, `cyberdeck-ctl` CLI, multi-monitor 3D Matrix wallpaper engine v3 with `SIGHUP` presets, GNOME Shell 50 live telemetry extension, and VS Code/Firefox pentest profiles). | `Bash` · `Python` · `KVM/QEMU` · `libvirt` · `GTK4/Cairo` · `GNOME Shell ESM` · `GitHub Actions CI` |
 | **[Concurrent-Simulation-of-a-Cafeteria-Service-System-Using-System-V-IPC](https://github.com/antofallea/Concurrent-Simulation-of-a-Cafeteria-Service-System-Using-System-V-IPC)** | Multi-process OS simulation modeling concurrent actors (customers, cooks, cashiers) as independent Linux processes synchronized via **System V IPC** (shared memory, semaphore sets, race-condition prevention, normal & overload stress scripts). | `C` · `POSIX/Linux` · `System V IPC` · `Makefile` · `Automated Stress Tests` |
 | **[RISC-TO-Architecture-Processor](https://github.com/antofallea/RISC-TO-Architecture-Processor)** | Ground-up **Verilog** hardware description of a modular RISC CPU implementing the Arithmetic Logic Unit (ALU), Control Unit, Register File, instruction decoding, and execution datapath. | `Verilog HDL` · `Digital Logic` · `CPU Datapath & ISA Design` |
