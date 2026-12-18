@@ -26,6 +26,9 @@
   <a href="https://github.com/antofallea/ChronoWeave/actions/workflows/ci.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/antofallea/ChronoWeave/ci.yml?style=for-the-badge&label=ChronoWeave_CI&labelColor=06140c&color=00c835" alt="ChronoWeave CI" />
   </a>
+  <a href="https://github.com/antofallea?tab=repositories">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fantofallea&query=%24.public_repos&style=for-the-badge&label=Public_Repos&labelColor=06140c&color=00f5d4&logo=github&logoColor=00f5d4" alt="Public Repositories" />
+  </a>
 </p>
 
 ---
