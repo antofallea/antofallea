@@ -17,6 +17,12 @@
   <a href="https://github.com/antofallea/cyberdeck-pentest-os">
     <img src="https://img.shields.io/badge/Security-KVM_Kali_Lab-00ff41?style=for-the-badge&logo=kalilinux&logoColor=020a04&labelColor=06140c" alt="Security Lab" />
   </a>
+  <a href="https://github.com/antofallea/vaultcloud/actions/workflows/ci.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/antofallea/vaultcloud/ci.yml?style=for-the-badge&label=VaultCloud_CI&labelColor=06140c&color=38bdf8" alt="VaultCloud CI" />
+  </a>
+  <a href="https://github.com/antofallea/cyberdeck-pentest-os/actions/workflows/ci.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/antofallea/cyberdeck-pentest-os/ci.yml?style=for-the-badge&label=CyberDeck_CI&labelColor=06140c&color=00ff41" alt="CyberDeck CI" />
+  </a>
   <a href="https://github.com/antofallea/ChronoWeave/actions/workflows/ci.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/antofallea/ChronoWeave/ci.yml?style=for-the-badge&label=ChronoWeave_CI&labelColor=06140c&color=00c835" alt="ChronoWeave CI" />
   </a>
@@ -77,14 +83,16 @@ flowchart TB
 
 | Project | Domain & Architecture | Stack & Verification |
 | :--- | :--- | :--- |
-| **[antonio-fallea-portfolio](https://github.com/antofallea/antonio-fallea-portfolio)** · *([Live World](https://antoniofallea.pages.dev))* | **Digital Citadel v2**: interactive third-person 3D architectural portfolio metropolis mapping all **11 public GitHub repositories** to sculpted monuments, built with **19 Blender 4.5 PBR `.glb` models**, 2 animated procedural cyber-monuments, **12 studio renders**, animated GLSL aurora sky shaders, ACES Filmic bloom, and holographic radar navigation. | `Three.js` · `GLSL Shaders` · `JavaScript` · `Vite` · `Blender 4.5 Python API` · `Cloudflare Pages` |
+| **[antonio-fallea-portfolio](https://github.com/antofallea/antonio-fallea-portfolio)** · *([Live World](https://antoniofallea.pages.dev))* | **ROOT_CITADEL (3D Noir Portfolio)**: interactive third-person 3D cyber-noir metropolis mapping all **11 public GitHub repositories** to realistic dark-steel & phosphor-green nodes — featuring rain-wet PBR puddle asphalt, nocturnal rainfall, storm-cloud GLSL sky, live scrolling CRT Linux terminals, 35mm tactical film shader, and Blender 4.5 PBR `.glb` architecture. | `Three.js` · `GLSL Shaders` · `JavaScript` · `Vite` · `Blender 4.5` · `Cloudflare Pages` |
 | **[TWEB-project](https://github.com/antofallea/TWEB-project)** *(OraPerOra)* | Full-stack community time-bank platform where members exchange services using time as currency, tracking hourly balances, exchanges, and moderation — engineered with full software engineering specifications (`vision` -> `ideation` -> `design` -> `synthesis`). | `React 19` · `TypeScript 6` · `Vite 8` · `Java (Maven)` · `Software Lifecycle Docs` |
 | **[VueWebSite-With-Vuex-Integration](https://github.com/antofallea/VueWebSite-With-Vuex-Integration)** *(RAM Ricambi Pro)* | Modern **Vue 3 + Vuex 4** automotive spare-parts B2B/B2C storefront featuring namespaced `catalog` & `cart` store modules, vehicle brand/OEM SKU filtering, B2B quick-order matrix, promo codes, 22% VAT calculation, technical quick-view modal, and persistent `localStorage` order history. | `Vue 3` · `Vuex 4` · `JavaScript` · `SweetAlert2` · `Responsive SPA` |
 | **[ELO-Clan-War-Discord-BOT-System](https://github.com/antofallea/ELO-Clan-War-Discord-BOT-System)** | Production Discord competitive matchmaking and **ELO rating system** for players and clans featuring automated queues, voice channel provisioning, image-verified score reporting, ScreenShare moderation workflows, and test coverage. | `JavaScript` · `Node.js` · `Discord.js` · `SQLite` · `Automated Tests` |
 
 #### 4. Data & Database Engineering
 
-- **[DB-Linking-Park-Project](https://github.com/antofallea/DB-Linking-Park-Project)** — Conceptual & logical relational database design, I/O workload analysis, schema normalization, and PostgreSQL DDL/DML specification.
+| Project | Domain & Architecture | Stack & Verification |
+| :--- | :--- | :--- |
+| **[DB-Linking-Park-Project](https://github.com/antofallea/DB-Linking-Park-Project)** | End-to-end **PostgreSQL** conceptual/logical/physical database design (12 normalized tables, quantitative I/O workload analysis, `O(1)` controlled redundancy, runnable DDL/DML & integrity constraint verification scripts). | `PostgreSQL` · `E-R Modeling` · `SQL DDL/DML` · `Query Optimization` |
 
 ---
 
@@ -104,14 +112,21 @@ flowchart TB
 
 - **Vertical Understanding**: From Verilog logic gates and OS semaphores to vector ranking and WebGL shaders — understand the layer beneath before abstracting over it.
 - **Reproducibility & Scientific Integrity**: Report only what is backed by checked-in code, runnable benchmarks, and raw outputs; audit and correct claims transparently.
-- **Automation & Verification**: Prefer reproducible scripts, CI validation, isolated test labs, and clean rollback mechanisms over manual setup.
+- **Automation & Verification**: Prefer reproducible scripts, Dockerized deployments, GitHub Actions CI validation, isolated test labs, and clean rollback mechanisms over manual setup.
 - **Craft in Execution**: Treat documentation, architecture diagrams, tooling ergonomics, and visual polish as first-class engineering deliverables.
 
 ---
 
+### Let's Connect · Open to Internships & Engineering Roles
+
+Based in **Turin, Italy** (University of Turin — Computer Science). Open to **Software Engineering, Systems/Linux, Security, Cloud Infrastructure, and AI Engineering** internships & roles (remote or hybrid).
+
 <p align="center">
   <a href="https://antoniofallea.pages.dev">
-    <img src="https://img.shields.io/badge/Explore_the_3D_Citadel-antoniofallea.pages.dev-00ff41?style=for-the-badge&logo=vercel&logoColor=020a04&labelColor=06140c" alt="Explore 3D Portfolio" />
+    <img src="https://img.shields.io/badge/3D_Portfolio-antoniofallea.pages.dev-00ff41?style=for-the-badge&logo=three.js&logoColor=020a04&labelColor=06140c" alt="Explore 3D Portfolio" />
+  </a>
+  <a href="mailto:antonio.fallea@edu.unito.it">
+    <img src="https://img.shields.io/badge/Email-antonio.fallea%40edu.unito.it-f59e0b?style=for-the-badge&logo=maildotru&logoColor=020a04&labelColor=06140c" alt="University Email" />
   </a>
   <a href="https://github.com/antofallea">
     <img src="https://img.shields.io/badge/GitHub-@antofallea-00f5d4?style=for-the-badge&logo=github&logoColor=020a04&labelColor=06140c" alt="GitHub" />
