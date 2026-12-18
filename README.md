@@ -11,6 +11,9 @@
   <a href="https://github.com/antofallea?tab=repositories">
     <img src="https://img.shields.io/badge/Focus-Full--Vertical_Systems_%26_AI-00f5d4?style=for-the-badge&logo=linux&logoColor=020a04&labelColor=06140c" alt="Focus" />
   </a>
+  <a href="https://github.com/antofallea/vaultcloud">
+    <img src="https://img.shields.io/badge/Cloud-VaultCloud_WireGuard_VPN-38bdf8?style=for-the-badge&logo=wireguard&logoColor=020a04&labelColor=06140c" alt="VaultCloud" />
+  </a>
   <a href="https://github.com/antofallea/cyberdeck-pentest-os">
     <img src="https://img.shields.io/badge/Security-KVM_Kali_Lab-00ff41?style=for-the-badge&logo=kalilinux&logoColor=020a04&labelColor=06140c" alt="Security Lab" />
   </a>
@@ -25,7 +28,7 @@
 
 Computer Science student and **full-vertical software & systems engineer** focused on understanding and building computing systems from the ground up — without relying on black boxes.
 
-My open-source work spans **five layers of the stack**: custom **Verilog RISC processor RTL**, **C/Linux System V IPC concurrency**, **KVM/QEMU offensive security infrastructure**, **auditable AI retrieval & entity-resolution research** in Python, and **interactive 3D WebGL / full-stack web applications**.
+My open-source work spans **five layers of the stack**: custom **Verilog RISC processor RTL**, **C/Linux System V IPC concurrency**, **KVM/QEMU offensive security & WireGuard self-hosted cloud infrastructure**, **auditable AI retrieval & entity-resolution research** in Python, and **interactive 3D WebGL / mobile Flutter / full-stack web applications**.
 
 ---
 
@@ -35,9 +38,9 @@ Every public repository in this profile targets a distinct layer of modern compu
 
 ```mermaid
 flowchart TB
-    L4["<b>LAYER 4 · 3D Graphics &amp; Full-Stack Applications</b><br/>Digital Citadel 3D Portfolio (Three.js + Blender) · OraPerOra (React 19 + TS + Java) · ELO Clan War Bot · Vue/Vuex"]
+    L4["<b>LAYER 4 · 3D Graphics, Mobile &amp; Full-Stack Apps</b><br/>Digital Citadel 3D Portfolio (Three.js + Blender) · VaultCloud (Flutter + PWA) · OraPerOra (React 19 + Java) · Vue 3 + Vuex 4 Store · ELO Bot"]
     L3["<b>LAYER 3 · AI Retrieval, Entity Resolution &amp; Data</b><br/>ChronoWeave (Time/Evidence Vector Index) · Relational Identity Structure (RIS Benchmark) · Relational DB Modeling"]
-    L2["<b>LAYER 2 · Offensive Security &amp; Linux Virtualization</b><br/>CyberDeck Pentest OS (Kali KVM/QEMU + Isolated Lab Net + Multi-Monitor 3D Engine + GNOME Shell 50 Extension)"]
+    L2["<b>LAYER 2 · Self-Hosted Cloud, VPN &amp; Offensive Security</b><br/>VaultCloud (FastAPI + WireGuard VPN + Dynamic Linux Disk Engine) · CyberDeck Pentest OS (Kali KVM/QEMU + Isolated Lab Net + GNOME 50 HUD)"]
     L1["<b>LAYER 1 · Operating Systems &amp; Concurrency</b><br/>Concurrent Cafeteria Simulation in C (Linux System V Shared Memory, Semaphores, IPC &amp; Overload Stress Harness)"]
     L0["<b>LAYER 0 · Hardware &amp; Processor Architecture</b><br/>RISC-TO Architecture Processor in Verilog (ALU, Control Unit, Register File, Instruction Decode &amp; Datapath)"]
 
@@ -61,10 +64,11 @@ flowchart TB
 | **[ChronoWeave](https://github.com/antofallea/ChronoWeave)** | Pluggable vector index for RAG, agent memory, and continual systems where cosine similarity alone is insufficient. Ranks normalized embeddings with explicit, auditable scoring across **semantic similarity, temporal freshness, source-aware evidence, and corroboration strength**. | `Python` · `pytest` · `GitHub Actions CI` · Synthetic Benchmarks · Paper & `CITATION.cff` · `SECURITY.md` |
 | **[relational-identity-structure](https://github.com/antofallea/relational-identity-structure)** | Research prototype representing entity identity via relational signatures for entity resolution. Includes fully runnable benchmarks, raw outputs, and a strictly audited paper (`DBLP-ACM` **0.991 F1**, `Amazon-Google`, `Abt-Buy`) with transparent withdrawal of non-reproducible earlier claims. | `Python` · `Entity Resolution` · `Reproducible Benchmarks` · `Scientific Auditability` |
 
-#### 2. Systems, Hardware & Offensive Security
+#### 2. Self-Hosted Cloud, Systems, Hardware & Offensive Security
 
 | Project | Domain & Architecture | Stack & Verification |
 | :--- | :--- | :--- |
+| **[vaultcloud](https://github.com/antofallea/vaultcloud)** | Fully configurable personal self-hosted cloud with **real-time Linux disk discovery (`lsblk`) & live file migration**, **Email + Password auth (Argon2id + JWT)**, chunked resumable uploads, HTTP `206` video streaming, EXIF photo thumbnails, built-in **WireGuard X25519 VPN peer & QR code provisioning**, installable **Mobile PWA**, and dedicated **Flutter (Android & iOS)** app. | `Python` · `FastAPI` · `SQLite WAL` · `WireGuard VPN` · `Flutter` · `PWA` · `pytest` |
 | **[cyberdeck-pentest-os](https://github.com/antofallea/cyberdeck-pentest-os)** | Modular Ubuntu/GNOME ethical hacking workstation and automated **Kali Linux KVM/QEMU/libvirt** virtualization lab (`virtiofs` sharing, SPICE one-click launcher with `flock` lock & TCP readiness checks, isolated `10.66.66.0/24` `pentest-lab` network, `cyberdeck-ctl` CLI, multi-monitor 3D Matrix wallpaper engine v3 with `SIGHUP` presets, GNOME Shell 50 live telemetry extension, and VS Code/Firefox pentest profiles). | `Bash` · `Python` · `KVM/QEMU` · `libvirt` · `GTK4/Cairo` · `GNOME Shell ESM` · `GitHub Actions CI` |
 | **[Concurrent-Simulation-of-a-Cafeteria-Service-System-Using-System-V-IPC](https://github.com/antofallea/Concurrent-Simulation-of-a-Cafeteria-Service-System-Using-System-V-IPC)** | Multi-process OS simulation modeling concurrent actors (customers, cooks, cashiers) as independent Linux processes synchronized via **System V IPC** (shared memory, semaphore sets, race-condition prevention, normal & overload stress scripts). | `C` · `POSIX/Linux` · `System V IPC` · `Makefile` · `Automated Stress Tests` |
 | **[RISC-TO-Architecture-Processor](https://github.com/antofallea/RISC-TO-Architecture-Processor)** | Ground-up **Verilog** hardware description of a modular RISC CPU implementing the Arithmetic Logic Unit (ALU), Control Unit, Register File, instruction decoding, and execution datapath. | `Verilog HDL` · `Digital Logic` · `CPU Datapath & ISA Design` |
@@ -73,14 +77,14 @@ flowchart TB
 
 | Project | Domain & Architecture | Stack & Verification |
 | :--- | :--- | :--- |
-| **[antonio-fallea-portfolio](https://github.com/antofallea/antonio-fallea-portfolio)** · *([Live World](https://antoniofallea.pages.dev))* | **Digital Citadel**: interactive third-person 3D architectural portfolio world mapping each GitHub repository to a sculpted pavilion inside a cyberpunk metropolis, built with **19 procedural Python-generated Blender 4.5 PBR `.glb` models** and **10 denoised Cycles studio renders**. | `Three.js` · `JavaScript` · `Vite` · `Blender 4.5 Python API` · `Cloudflare Pages` |
+| **[antonio-fallea-portfolio](https://github.com/antofallea/antonio-fallea-portfolio)** · *([Live World](https://antoniofallea.pages.dev))* | **Digital Citadel v2**: interactive third-person 3D architectural portfolio metropolis mapping all **11 public GitHub repositories** to sculpted monuments, built with **19 Blender 4.5 PBR `.glb` models**, 2 animated procedural cyber-monuments, **12 studio renders**, animated GLSL aurora sky shaders, ACES Filmic bloom, and holographic radar navigation. | `Three.js` · `GLSL Shaders` · `JavaScript` · `Vite` · `Blender 4.5 Python API` · `Cloudflare Pages` |
 | **[TWEB-project](https://github.com/antofallea/TWEB-project)** *(OraPerOra)* | Full-stack community time-bank platform where members exchange services using time as currency, tracking hourly balances, exchanges, and moderation — engineered with full software engineering specifications (`vision` -> `ideation` -> `design` -> `synthesis`). | `React 19` · `TypeScript 6` · `Vite 8` · `Java (Maven)` · `Software Lifecycle Docs` |
+| **[VueWebSite-With-Vuex-Integration](https://github.com/antofallea/VueWebSite-With-Vuex-Integration)** *(RAM Ricambi Pro)* | Modern **Vue 3 + Vuex 4** automotive spare-parts B2B/B2C storefront featuring namespaced `catalog` & `cart` store modules, vehicle brand/OEM SKU filtering, B2B quick-order matrix, promo codes, 22% VAT calculation, technical quick-view modal, and persistent `localStorage` order history. | `Vue 3` · `Vuex 4` · `JavaScript` · `SweetAlert2` · `Responsive SPA` |
 | **[ELO-Clan-War-Discord-BOT-System](https://github.com/antofallea/ELO-Clan-War-Discord-BOT-System)** | Production Discord competitive matchmaking and **ELO rating system** for players and clans featuring automated queues, voice channel provisioning, image-verified score reporting, ScreenShare moderation workflows, and test coverage. | `JavaScript` · `Node.js` · `Discord.js` · `SQLite` · `Automated Tests` |
 
-#### 4. Data & Web Foundations
+#### 4. Data & Database Engineering
 
-- **[DB-Linking-Park-Project](https://github.com/antofallea/DB-Linking-Park-Project)** — Conceptual & logical relational database design, schema normalization, and technical specification.
-- **[VueWebSite-With-Vuex-Integration](https://github.com/antofallea/VueWebSite-With-Vuex-Integration)** — Modular **Vue.js + Vuex** single-page application exploring centralized state management.
+- **[DB-Linking-Park-Project](https://github.com/antofallea/DB-Linking-Park-Project)** — Conceptual & logical relational database design, I/O workload analysis, schema normalization, and PostgreSQL DDL/DML specification.
 
 ---
 
@@ -90,8 +94,8 @@ flowchart TB
 | :--- | :--- |
 | **Systems & Low-Level** | ![C](https://img.shields.io/badge/C-00ff41?style=flat-square&logo=c&logoColor=020a04) ![Verilog](https://img.shields.io/badge/Verilog_HDL-00f5d4?style=flat-square&logoColor=020a04) ![Linux](https://img.shields.io/badge/Linux_IPC_%26_Kernel-06140c?style=flat-square&logo=linux&logoColor=00ff41) ![Bash](https://img.shields.io/badge/Bash-06140c?style=flat-square&logo=gnubash&logoColor=00ff41) ![Make](https://img.shields.io/badge/Makefile-06140c?style=flat-square&logo=gnu&logoColor=00f5d4) |
 | **AI, Retrieval & Data** | ![Python](https://img.shields.io/badge/Python-00ff41?style=flat-square&logo=python&logoColor=020a04) ![Vector Search](https://img.shields.io/badge/Vector_Retrieval_%26_RAG-06140c?style=flat-square&logoColor=00f5d4) ![Entity Resolution](https://img.shields.io/badge/Entity_Resolution-06140c?style=flat-square&logoColor=00ff41) ![SQL](https://img.shields.io/badge/Relational_DB_%26_SQL-06140c?style=flat-square&logo=postgresql&logoColor=00f5d4) |
-| **Security & Virtualization** | ![KVM/QEMU](https://img.shields.io/badge/KVM_%2F_QEMU_%2F_libvirt-00c835?style=flat-square&logo=qemu&logoColor=020a04) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-06140c?style=flat-square&logo=kalilinux&logoColor=00f5d4) ![Networking](https://img.shields.io/badge/Isolated_Lab_Networking-06140c?style=flat-square&logo=wireshark&logoColor=00ff41) ![Docker](https://img.shields.io/badge/Docker-06140c?style=flat-square&logo=docker&logoColor=00f5d4) |
-| **Full-Stack & 3D Web** | ![TypeScript](https://img.shields.io/badge/TypeScript-00f5d4?style=flat-square&logo=typescript&logoColor=020a04) ![JavaScript](https://img.shields.io/badge/JavaScript-06140c?style=flat-square&logo=javascript&logoColor=00ff41) ![React](https://img.shields.io/badge/React_19-06140c?style=flat-square&logo=react&logoColor=00f5d4) ![Java](https://img.shields.io/badge/Java-06140c?style=flat-square&logo=openjdk&logoColor=00ff41) ![Three.js](https://img.shields.io/badge/Three.js-06140c?style=flat-square&logo=threedotjs&logoColor=00ff41) ![Blender](https://img.shields.io/badge/Blender_Python-06140c?style=flat-square&logo=blender&logoColor=00f5d4) ![Vue](https://img.shields.io/badge/Vue_%2F_Vuex-06140c?style=flat-square&logo=vuedotjs&logoColor=00ff41) ![Vite](https://img.shields.io/badge/Vite-06140c?style=flat-square&logo=vite&logoColor=00f5d4) |
+| **Cloud, Security & Virtualization** | ![FastAPI](https://img.shields.io/badge/FastAPI-00ff41?style=flat-square&logo=fastapi&logoColor=020a04) ![WireGuard](https://img.shields.io/badge/WireGuard_VPN-38bdf8?style=flat-square&logo=wireguard&logoColor=020a04) ![KVM/QEMU](https://img.shields.io/badge/KVM_%2F_QEMU_%2F_libvirt-00c835?style=flat-square&logo=qemu&logoColor=020a04) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-06140c?style=flat-square&logo=kalilinux&logoColor=00f5d4) ![Flutter](https://img.shields.io/badge/Flutter-06140c?style=flat-square&logo=flutter&logoColor=38bdf8) ![Docker](https://img.shields.io/badge/Docker-06140c?style=flat-square&logo=docker&logoColor=00f5d4) |
+| **Full-Stack & 3D Web** | ![TypeScript](https://img.shields.io/badge/TypeScript-00f5d4?style=flat-square&logo=typescript&logoColor=020a04) ![JavaScript](https://img.shields.io/badge/JavaScript-06140c?style=flat-square&logo=javascript&logoColor=00ff41) ![React](https://img.shields.io/badge/React_19-06140c?style=flat-square&logo=react&logoColor=00f5d4) ![Vue](https://img.shields.io/badge/Vue_3_%2F_Vuex_4-06140c?style=flat-square&logo=vuedotjs&logoColor=00ff41) ![Java](https://img.shields.io/badge/Java-06140c?style=flat-square&logo=openjdk&logoColor=00ff41) ![Three.js](https://img.shields.io/badge/Three.js_%2F_GLSL-06140c?style=flat-square&logo=threedotjs&logoColor=00ff41) ![Blender](https://img.shields.io/badge/Blender_Python-06140c?style=flat-square&logo=blender&logoColor=00f5d4) ![Vite](https://img.shields.io/badge/Vite-06140c?style=flat-square&logo=vite&logoColor=00f5d4) |
 | **Engineering & Quality** | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions_CI-06140c?style=flat-square&logo=githubactions&logoColor=00ff41) ![Git](https://img.shields.io/badge/Git-06140c?style=flat-square&logo=git&logoColor=00f5d4) ![GTK4](https://img.shields.io/badge/GTK4_%2F_Cairo-06140c?style=flat-square&logo=gnome&logoColor=00ff41) ![VS Code](https://img.shields.io/badge/VS_Code-06140c?style=flat-square&logo=visualstudiocode&logoColor=00f5d4) |
 
 ---
