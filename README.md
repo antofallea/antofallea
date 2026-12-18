@@ -8,6 +8,9 @@
   <a href="https://antoniofallea.pages.dev">
     <img src="https://img.shields.io/badge/3D_Digital_Citadel-antoniofallea.pages.dev-00c835?style=for-the-badge&logo=three.js&logoColor=020a04&labelColor=06140c" alt="Live 3D Portfolio" />
   </a>
+  <a href="https://antoniofallea.pages.dev/Antonio_Fallea_CV.pdf">
+    <img src="https://img.shields.io/badge/Resume-Download_CV_(PDF)-f59e0b?style=for-the-badge&logo=readthedocs&logoColor=020a04&labelColor=06140c" alt="Download CV PDF" />
+  </a>
   <a href="https://github.com/antofallea?tab=repositories">
     <img src="https://img.shields.io/badge/Focus-Full--Vertical_Systems_%26_AI-00f5d4?style=for-the-badge&logo=linux&logoColor=020a04&labelColor=06140c" alt="Focus" />
   </a>
@@ -130,6 +133,9 @@ Based in **Turin, Italy** (University of Turin — Computer Science). Open to **
 <p align="center">
   <a href="https://antoniofallea.pages.dev">
     <img src="https://img.shields.io/badge/3D_Portfolio-antoniofallea.pages.dev-00ff41?style=for-the-badge&logo=three.js&logoColor=020a04&labelColor=06140c" alt="Explore 3D Portfolio" />
+  </a>
+  <a href="https://antoniofallea.pages.dev/Antonio_Fallea_CV.pdf">
+    <img src="https://img.shields.io/badge/CV-Download_PDF-f59e0b?style=for-the-badge&logo=readthedocs&logoColor=020a04&labelColor=06140c" alt="Download CV PDF" />
   </a>
   <a href="https://www.linkedin.com/in/antonio-fallea-5124b227a/">
     <img src="https://img.shields.io/badge/LinkedIn-Antonio_Fallea-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=06140c" alt="LinkedIn" />
