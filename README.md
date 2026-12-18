@@ -131,6 +131,9 @@ Based in **Turin, Italy** (University of Turin — Computer Science). Open to **
   <a href="https://antoniofallea.pages.dev">
     <img src="https://img.shields.io/badge/3D_Portfolio-antoniofallea.pages.dev-00ff41?style=for-the-badge&logo=three.js&logoColor=020a04&labelColor=06140c" alt="Explore 3D Portfolio" />
   </a>
+  <a href="https://www.linkedin.com/in/antonio-fallea-5124b227a/">
+    <img src="https://img.shields.io/badge/LinkedIn-Antonio_Fallea-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=06140c" alt="LinkedIn" />
+  </a>
   <a href="mailto:antonio.fallea@edu.unito.it">
     <img src="https://img.shields.io/badge/Email-antonio.fallea%40edu.unito.it-f59e0b?style=for-the-badge&logo=maildotru&logoColor=020a04&labelColor=06140c" alt="University Email" />
   </a>
