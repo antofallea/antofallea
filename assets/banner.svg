@@ -47,7 +47,7 @@
 
   <!-- Top telemetry header -->
   <text x="54" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#00ff41" fill-opacity="0.80" letter-spacing="2">SYS://AF_CORE  //  @ANTOFALLEA</text>
-  <text x="1146" y="47" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#00f5d4" fill-opacity="0.82" letter-spacing="1.5">RTL &#x2192; KERNEL &#x2192; SECURITY &#x2192; AI &#x2192; 3D WEB</text>
+  <text x="1146" y="47" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#00f5d4" fill-opacity="0.82" letter-spacing="1.5">RTL &#x2192; KERNEL &#x2192; CLOUD/SEC &#x2192; AI &#x2192; 3D WEB</text>
 
   <!-- Main Title -->
   <text x="600" y="132" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="52" font-weight="700" fill="#eafff0" letter-spacing="6">ANTONIO FALLEA</text>
@@ -56,7 +56,7 @@
   <line x1="330" y1="154" x2="870" y2="154" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.85"/>
 
   <!-- Subtitle -->
-  <text x="600" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#00ff41" letter-spacing="2.2">SYSTEMS ENGINEERING  &#x2022;  AI RETRIEVAL  &#x2022;  OFFENSIVE SECURITY  &#x2022;  3D WEB</text>
+  <text x="600" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="600" fill="#00ff41" letter-spacing="2">SYSTEMS  &#x2022;  SELF-HOSTED CLOUD &amp; VPN  &#x2022;  SECURITY  &#x2022;  AI  &#x2022;  3D WEB</text>
 
   <!-- Bottom pills -->
   <rect x="330" y="212" width="166" height="28" rx="6" fill="#071a0f" stroke="#00ff41" stroke-opacity="0.45" stroke-width="1"/>
