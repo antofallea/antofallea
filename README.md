@@ -1,42 +1,115 @@
-Hi, I'm Antonio 👋
-💻 Software Developer | 🎓 Computer Science Student
+<p align="center">
+  <a href="https://antoniofallea.pages.dev">
+    <img src="assets/banner.svg" alt="Antonio Fallea — Systems Engineering, AI Retrieval, Offensive Security & 3D Web" width="100%" />
+  </a>
+</p>
 
-I'm a developer passionate about software engineering, modern web development, and computer systems. 🚀
+<p align="center">
+  <a href="https://antoniofallea.pages.dev">
+    <img src="https://img.shields.io/badge/3D_Digital_Citadel-antoniofallea.pages.dev-00c835?style=for-the-badge&logo=three.js&logoColor=020a04&labelColor=06140c" alt="Live 3D Portfolio" />
+  </a>
+  <a href="https://github.com/antofallea?tab=repositories">
+    <img src="https://img.shields.io/badge/Focus-Full--Vertical_Systems_%26_AI-00f5d4?style=for-the-badge&logo=linux&logoColor=020a04&labelColor=06140c" alt="Focus" />
+  </a>
+  <a href="https://github.com/antofallea/cyberdeck-pentest-os">
+    <img src="https://img.shields.io/badge/Security-KVM_Kali_Lab-00ff41?style=for-the-badge&logo=kalilinux&logoColor=020a04&labelColor=06140c" alt="Security Lab" />
+  </a>
+  <a href="https://github.com/antofallea/ChronoWeave/actions/workflows/ci.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/antofallea/ChronoWeave/ci.yml?style=for-the-badge&label=ChronoWeave_CI&labelColor=06140c&color=00c835" alt="ChronoWeave CI" />
+  </a>
+</p>
 
-I enjoy building projects that combine practical applications with a deeper understanding of how technology works. 🧠⚙️
+---
 
-I'm currently pursuing a degree in Computer Science 🎓 and continuously improving my skills through personal projects, experimentation, and hands-on development. 🔥
+### `whoami`
 
-🚀 What I'm working on
+Computer Science student and **full-vertical software & systems engineer** focused on understanding and building computing systems from the ground up — without relying on black boxes.
 
-🌐 Web development — Building modern, responsive, and interactive websites.
+My open-source work spans **five layers of the stack**: custom **Verilog RISC processor RTL**, **C/Linux System V IPC concurrency**, **KVM/QEMU offensive security infrastructure**, **auditable AI retrieval & entity-resolution research** in Python, and **interactive 3D WebGL / full-stack web applications**.
 
-💻 Software engineering — Developing applications and exploring different programming languages.
+---
 
-🖥️ Computer systems — Learning about operating systems, computer architecture, and low-level programming.
+### Full-Vertical Engineering Architecture
 
-🤖 Artificial intelligence & automation — Exploring how intelligent systems can improve software and workflows.
+Every public repository in this profile targets a distinct layer of modern computing:
 
-🧩 Problem solving — Working on algorithms, data structures, and challenging technical projects.
+```mermaid
+flowchart TB
+    L4["<b>LAYER 4 · 3D Graphics &amp; Full-Stack Applications</b><br/>Digital Citadel 3D Portfolio (Three.js + Blender) · OraPerOra (React 19 + TS + Java) · ELO Clan War Bot · Vue/Vuex"]
+    L3["<b>LAYER 3 · AI Retrieval, Entity Resolution &amp; Data</b><br/>ChronoWeave (Time/Evidence Vector Index) · Relational Identity Structure (RIS Benchmark) · Relational DB Modeling"]
+    L2["<b>LAYER 2 · Offensive Security &amp; Linux Virtualization</b><br/>CyberDeck Pentest OS (Kali KVM/QEMU + Isolated Lab Net + Multi-Monitor 3D Engine + GNOME Shell 50 Extension)"]
+    L1["<b>LAYER 1 · Operating Systems &amp; Concurrency</b><br/>Concurrent Cafeteria Simulation in C (Linux System V Shared Memory, Semaphores, IPC &amp; Overload Stress Harness)"]
+    L0["<b>LAYER 0 · Hardware &amp; Processor Architecture</b><br/>RISC-TO Architecture Processor in Verilog (ALU, Control Unit, Register File, Instruction Decode &amp; Datapath)"]
 
-📌 Featured Projects
+    L4 --> L3 --> L2 --> L1 --> L0
 
-Here are some of the projects I've been working on:
+    style L4 fill:#071a12,stroke:#00f5d4,color:#eafff0
+    style L3 fill:#071a10,stroke:#00ff41,color:#eafff0
+    style L2 fill:#06170d,stroke:#00ff41,color:#eafff0
+    style L1 fill:#05140b,stroke:#00c835,color:#eafff0
+    style L0 fill:#041008,stroke:#00a82d,color:#eafff0
+```
 
-🐍 relational-identity-structure — This repository implements a prototype for representing entity identity through relational signatures
+---
 
-⏳ ChronoWeave — A pluggable vector index for AI retrieval where similarity is not enough.
+### Selected Engineering Work
 
-🤖 ELO-Clan-War-Discord-BOT-System — A Discord bot system.
+#### 1. AI Retrieval & Research Engineering
 
-🧵 Concurrent-Simulation-of-a-Cafeteria-Service-System-Using-System-V-IPC — A C project focused on concurrent programming and System V IPC.
+| Project | Domain & Architecture | Stack & Verification |
+| :--- | :--- | :--- |
+| **[ChronoWeave](https://github.com/antofallea/ChronoWeave)** | Pluggable vector index for RAG, agent memory, and continual systems where cosine similarity alone is insufficient. Ranks normalized embeddings with explicit, auditable scoring across **semantic similarity, temporal freshness, source-aware evidence, and corroboration strength**. | `Python` · `pytest` · `GitHub Actions CI` · Synthetic Benchmarks · Paper & `CITATION.cff` · `SECURITY.md` |
+| **[relational-identity-structure](https://github.com/antofallea/relational-identity-structure)** | Research prototype representing entity identity via relational signatures for entity resolution. Includes fully runnable benchmarks, raw outputs, and a strictly audited paper (`DBLP-ACM` **0.991 F1**, `Amazon-Google`, `Abt-Buy`) with transparent withdrawal of non-reproducible earlier claims. | `Python` · `Entity Resolution` · `Reproducible Benchmarks` · `Scientific Auditability` |
 
-🖥️ RISC-TO-Architecture-Processor — A Verilog project exploring processor architecture.
+#### 2. Systems, Hardware & Offensive Security
 
-🌐 Connect with me
+| Project | Domain & Architecture | Stack & Verification |
+| :--- | :--- | :--- |
+| **[cyberdeck-pentest-os](https://github.com/antofallea/cyberdeck-pentest-os)** | Modular Ubuntu/GNOME ethical hacking workstation and automated **Kali Linux KVM/QEMU/libvirt** virtualization lab (`virtiofs` sharing, SPICE one-click launcher with `flock` lock & TCP readiness checks, isolated `10.66.66.0/24` `pentest-lab` network, `cyberdeck-ctl` CLI, multi-monitor 3D Matrix wallpaper engine v3 with `SIGHUP` presets, GNOME Shell 50 live telemetry extension, and VS Code/Firefox pentest profiles). | `Bash` · `Python` · `KVM/QEMU` · `libvirt` · `GTK4/Cairo` · `GNOME Shell ESM` · `GitHub Actions CI` |
+| **[Concurrent-Simulation-of-a-Cafeteria-Service-System-Using-System-V-IPC](https://github.com/antofallea/Concurrent-Simulation-of-a-Cafeteria-Service-System-Using-System-V-IPC)** | Multi-process OS simulation modeling concurrent actors (customers, cooks, cashiers) as independent Linux processes synchronized via **System V IPC** (shared memory, semaphore sets, race-condition prevention, normal & overload stress scripts). | `C` · `POSIX/Linux` · `System V IPC` · `Makefile` · `Automated Stress Tests` |
+| **[RISC-TO-Architecture-Processor](https://github.com/antofallea/RISC-TO-Architecture-Processor)** | Ground-up **Verilog** hardware description of a modular RISC CPU implementing the Arithmetic Logic Unit (ALU), Control Unit, Register File, instruction decoding, and execution datapath. | `Verilog HDL` · `Digital Logic` · `CPU Datapath & ISA Design` |
 
-🌍 Portfolio: https://antoniofallea.pages.dev
+#### 3. Interactive 3D Graphics & Full-Stack Systems
 
-🐙 GitHub: @antofallea
+| Project | Domain & Architecture | Stack & Verification |
+| :--- | :--- | :--- |
+| **[antonio-fallea-portfolio](https://github.com/antofallea/antonio-fallea-portfolio)** · *([Live World](https://antoniofallea.pages.dev))* | **Digital Citadel**: interactive third-person 3D architectural portfolio world mapping each GitHub repository to a sculpted pavilion inside a cyberpunk metropolis, built with **19 procedural Python-generated Blender 4.5 PBR `.glb` models** and **10 denoised Cycles studio renders**. | `Three.js` · `JavaScript` · `Vite` · `Blender 4.5 Python API` · `Cloudflare Pages` |
+| **[TWEB-project](https://github.com/antofallea/TWEB-project)** *(OraPerOra)* | Full-stack community time-bank platform where members exchange services using time as currency, tracking hourly balances, exchanges, and moderation — engineered with full software engineering specifications (`vision` -> `ideation` -> `design` -> `synthesis`). | `React 19` · `TypeScript 6` · `Vite 8` · `Java (Maven)` · `Software Lifecycle Docs` |
+| **[ELO-Clan-War-Discord-BOT-System](https://github.com/antofallea/ELO-Clan-War-Discord-BOT-System)** | Production Discord competitive matchmaking and **ELO rating system** for players and clans featuring automated queues, voice channel provisioning, image-verified score reporting, ScreenShare moderation workflows, and test coverage. | `JavaScript` · `Node.js` · `Discord.js` · `SQLite` · `Automated Tests` |
 
-✨ Always learning, always building. 🚀
+#### 4. Data & Web Foundations
+
+- **[DB-Linking-Park-Project](https://github.com/antofallea/DB-Linking-Park-Project)** — Conceptual & logical relational database design, schema normalization, and technical specification.
+- **[VueWebSite-With-Vuex-Integration](https://github.com/antofallea/VueWebSite-With-Vuex-Integration)** — Modular **Vue.js + Vuex** single-page application exploring centralized state management.
+
+---
+
+### Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Systems & Low-Level** | ![C](https://img.shields.io/badge/C-00ff41?style=flat-square&logo=c&logoColor=020a04) ![Verilog](https://img.shields.io/badge/Verilog_HDL-00f5d4?style=flat-square&logoColor=020a04) ![Linux](https://img.shields.io/badge/Linux_IPC_%26_Kernel-06140c?style=flat-square&logo=linux&logoColor=00ff41) ![Bash](https://img.shields.io/badge/Bash-06140c?style=flat-square&logo=gnubash&logoColor=00ff41) ![Make](https://img.shields.io/badge/Makefile-06140c?style=flat-square&logo=gnu&logoColor=00f5d4) |
+| **AI, Retrieval & Data** | ![Python](https://img.shields.io/badge/Python-00ff41?style=flat-square&logo=python&logoColor=020a04) ![Vector Search](https://img.shields.io/badge/Vector_Retrieval_%26_RAG-06140c?style=flat-square&logoColor=00f5d4) ![Entity Resolution](https://img.shields.io/badge/Entity_Resolution-06140c?style=flat-square&logoColor=00ff41) ![SQL](https://img.shields.io/badge/Relational_DB_%26_SQL-06140c?style=flat-square&logo=postgresql&logoColor=00f5d4) |
+| **Security & Virtualization** | ![KVM/QEMU](https://img.shields.io/badge/KVM_%2F_QEMU_%2F_libvirt-00c835?style=flat-square&logo=qemu&logoColor=020a04) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-06140c?style=flat-square&logo=kalilinux&logoColor=00f5d4) ![Networking](https://img.shields.io/badge/Isolated_Lab_Networking-06140c?style=flat-square&logo=wireshark&logoColor=00ff41) ![Docker](https://img.shields.io/badge/Docker-06140c?style=flat-square&logo=docker&logoColor=00f5d4) |
+| **Full-Stack & 3D Web** | ![TypeScript](https://img.shields.io/badge/TypeScript-00f5d4?style=flat-square&logo=typescript&logoColor=020a04) ![JavaScript](https://img.shields.io/badge/JavaScript-06140c?style=flat-square&logo=javascript&logoColor=00ff41) ![React](https://img.shields.io/badge/React_19-06140c?style=flat-square&logo=react&logoColor=00f5d4) ![Java](https://img.shields.io/badge/Java-06140c?style=flat-square&logo=openjdk&logoColor=00ff41) ![Three.js](https://img.shields.io/badge/Three.js-06140c?style=flat-square&logo=threedotjs&logoColor=00ff41) ![Blender](https://img.shields.io/badge/Blender_Python-06140c?style=flat-square&logo=blender&logoColor=00f5d4) ![Vue](https://img.shields.io/badge/Vue_%2F_Vuex-06140c?style=flat-square&logo=vuedotjs&logoColor=00ff41) ![Vite](https://img.shields.io/badge/Vite-06140c?style=flat-square&logo=vite&logoColor=00f5d4) |
+| **Engineering & Quality** | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions_CI-06140c?style=flat-square&logo=githubactions&logoColor=00ff41) ![Git](https://img.shields.io/badge/Git-06140c?style=flat-square&logo=git&logoColor=00f5d4) ![GTK4](https://img.shields.io/badge/GTK4_%2F_Cairo-06140c?style=flat-square&logo=gnome&logoColor=00ff41) ![VS Code](https://img.shields.io/badge/VS_Code-06140c?style=flat-square&logo=visualstudiocode&logoColor=00f5d4) |
+
+---
+
+### Engineering Principles
+
+- **Vertical Understanding**: From Verilog logic gates and OS semaphores to vector ranking and WebGL shaders — understand the layer beneath before abstracting over it.
+- **Reproducibility & Scientific Integrity**: Report only what is backed by checked-in code, runnable benchmarks, and raw outputs; audit and correct claims transparently.
+- **Automation & Verification**: Prefer reproducible scripts, CI validation, isolated test labs, and clean rollback mechanisms over manual setup.
+- **Craft in Execution**: Treat documentation, architecture diagrams, tooling ergonomics, and visual polish as first-class engineering deliverables.
+
+---
+
+<p align="center">
+  <a href="https://antoniofallea.pages.dev">
+    <img src="https://img.shields.io/badge/Explore_the_3D_Citadel-antoniofallea.pages.dev-00ff41?style=for-the-badge&logo=vercel&logoColor=020a04&labelColor=06140c" alt="Explore 3D Portfolio" />
+  </a>
+  <a href="https://github.com/antofallea">
+    <img src="https://img.shields.io/badge/GitHub-@antofallea-00f5d4?style=for-the-badge&logo=github&logoColor=020a04&labelColor=06140c" alt="GitHub" />
+  </a>
+</p>
