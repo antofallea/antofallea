@@ -47,6 +47,17 @@ My open-source work spans **five layers of the stack**: custom **Verilog RISC pr
 
 ---
 
+### Flagship Open-Source Projects — Try in 30 Seconds
+
+| Repository | What It Solves | Quick Try | Stars |
+| :--- | :--- | :--- | :---: |
+| **[ChronoWeave](https://github.com/antofallea/ChronoWeave)** | Zero-dependency temporal & evidence-aware vector index for RAG & agent memory (`0.979 trusted@1`, `0.057 ms p50`, WAL + FAISS) | `pip install git+https://github.com/antofallea/ChronoWeave.git` | [![Stars](https://img.shields.io/github/stars/antofallea/ChronoWeave?style=social)](https://github.com/antofallea/ChronoWeave) |
+| **[VaultCloud](https://github.com/antofallea/vaultcloud)** | Lightweight self-hosted personal cloud (FastAPI + SQLite WAL, live `lsblk` disk switching, WireGuard QR VPN, PWA + Flutter) | `docker run -p 8443:8443 ghcr.io/antofallea/vaultcloud:latest` | [![Stars](https://img.shields.io/github/stars/antofallea/vaultcloud?style=social)](https://github.com/antofallea/vaultcloud) |
+| **[CyberDeck Pentest OS](https://github.com/antofallea/cyberdeck-pentest-os)** | Modular Ubuntu pentest workstation + automated Kali Linux KVM/QEMU lab, 3D Matrix live wallpaper & GNOME HUD | `git clone ... && make install` (`make uninstall` rollback) | [![Stars](https://img.shields.io/github/stars/antofallea/cyberdeck-pentest-os?style=social)](https://github.com/antofallea/cyberdeck-pentest-os) |
+| **[ROOT_CITADEL](https://github.com/antofallea/antonio-fallea-portfolio)** | Interactive third-person 3D cyber-noir WebGL portfolio (Three.js + GLSL shaders + 19 Blender 4.5 PBR models) | [**Launch Live 3D World →**](https://antoniofallea.pages.dev) | [![Stars](https://img.shields.io/github/stars/antofallea/antonio-fallea-portfolio?style=social)](https://github.com/antofallea/antonio-fallea-portfolio) |
+
+---
+
 ### Full-Vertical Engineering Architecture
 
 Every public repository in this profile targets a distinct layer of modern computing:
@@ -76,14 +87,14 @@ flowchart TB
 
 | Project | Domain & Architecture | Stack & Verification |
 | :--- | :--- | :--- |
-| **[ChronoWeave](https://github.com/antofallea/ChronoWeave)** | Pluggable vector index for RAG, agent memory, and continual systems where cosine similarity alone is insufficient. Ranks normalized embeddings with explicit, auditable scoring across **semantic similarity, temporal freshness, source-aware evidence, and corroboration strength**. | `Python` · `pytest` · `GitHub Actions CI` · Synthetic Benchmarks · Paper & `CITATION.cff` · `SECURITY.md` |
+| **[ChronoWeave](https://github.com/antofallea/ChronoWeave)** | Pluggable vector index for RAG, agent memory, and continual systems where cosine similarity alone is insufficient. Ranks normalized embeddings with explicit, auditable scoring across **semantic similarity, temporal freshness, source-aware evidence, and corroboration strength** (`0.979 trusted@1`, `0.057 ms p50`, `31.6×` speedup vs exact scan on synthetic N=8,000 benchmark). | `Python` · `Zero Core Deps` · `FAISS` · `unittest` · `GitHub Actions CI` · Paper & `CITATION.cff` |
 | **[relational-identity-structure](https://github.com/antofallea/relational-identity-structure)** | Research prototype representing entity identity via relational signatures for entity resolution. Includes fully runnable benchmarks, raw outputs, and a strictly audited paper (`DBLP-ACM` **0.991 F1**, `Amazon-Google`, `Abt-Buy`) with transparent withdrawal of non-reproducible earlier claims. | `Python` · `Entity Resolution` · `Reproducible Benchmarks` · `Scientific Auditability` |
 
 #### 2. Self-Hosted Cloud, Systems, Hardware & Offensive Security
 
 | Project | Domain & Architecture | Stack & Verification |
 | :--- | :--- | :--- |
-| **[vaultcloud](https://github.com/antofallea/vaultcloud)** | Fully configurable personal self-hosted cloud with **real-time Linux disk discovery (`lsblk`) & live file migration**, **Email + Password auth (Argon2id + JWT)**, chunked resumable uploads, HTTP `206` video streaming, EXIF photo thumbnails, built-in **WireGuard X25519 VPN peer & QR code provisioning**, **Prometheus `/metrics` + Grafana stack** (571 req/s, 30.7ms p50 benchmark), installable **Mobile PWA**, and dedicated **Flutter (Android & iOS)** app. | `Python` · `FastAPI` · `SQLite WAL` · `WireGuard VPN` · `Prometheus` · `Docker` · `Flutter` · `pytest` |
+| **[vaultcloud](https://github.com/antofallea/vaultcloud)** | Fully configurable personal self-hosted cloud with **real-time Linux disk discovery (`lsblk`) & live file migration**, **Email + Password auth (Argon2id + JWT)**, chunked resumable uploads, HTTP `206` video streaming, EXIF photo thumbnails, built-in **WireGuard X25519 VPN peer & QR code provisioning**, **Prometheus `/metrics` + Grafana stack** (571 req/s, 30.7ms p50 benchmark), prebuilt **GHCR Docker image**, installable **Mobile PWA**, and dedicated **Flutter (Android & iOS)** app. | `Python` · `FastAPI` · `SQLite WAL` · `WireGuard VPN` · `Prometheus` · `Docker / GHCR` · `Flutter` · `pytest` |
 | **[cyberdeck-pentest-os](https://github.com/antofallea/cyberdeck-pentest-os)** | Modular Ubuntu/GNOME ethical hacking workstation and automated **Kali Linux KVM/QEMU/libvirt** virtualization lab (`virtiofs` sharing, SPICE one-click launcher with `flock` lock & TCP readiness checks, isolated `10.66.66.0/24` `pentest-lab` network, `cyberdeck-ctl` CLI, multi-monitor 3D Matrix wallpaper engine v3 with `SIGHUP` presets, GNOME Shell 50 live telemetry extension, and VS Code/Firefox pentest profiles). | `Bash` · `Python` · `KVM/QEMU` · `libvirt` · `GTK4/Cairo` · `GNOME Shell ESM` · `GitHub Actions CI` |
 | **[Concurrent-Simulation-of-a-Cafeteria-Service-System-Using-System-V-IPC](https://github.com/antofallea/Concurrent-Simulation-of-a-Cafeteria-Service-System-Using-System-V-IPC)** | Multi-process OS simulation modeling concurrent actors (customers, cooks, cashiers) as independent Linux processes synchronized via **System V IPC** (shared memory, semaphore sets, race-condition prevention, normal & overload stress scripts). | `C` · `POSIX/Linux` · `System V IPC` · `Makefile` · `Automated Stress Tests` |
 | **[RISC-TO-Architecture-Processor](https://github.com/antofallea/RISC-TO-Architecture-Processor)** | Ground-up **Verilog** hardware description of a modular RISC CPU implementing the Arithmetic Logic Unit (ALU), Control Unit, Register File, instruction decoding, and execution datapath. | `Verilog HDL` · `Digital Logic` · `CPU Datapath & ISA Design` |
