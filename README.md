@@ -35,6 +35,9 @@
   <a href="https://github.com/antofallea/ChronoWeave/actions/workflows/ci.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/antofallea/ChronoWeave/ci.yml?style=for-the-badge&label=ChronoWeave_CI&labelColor=06140c&color=00c835" alt="ChronoWeave CI" />
   </a>
+  <a href="https://github.com/antofallea/relational-identity-structure/actions/workflows/ci.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/antofallea/relational-identity-structure/ci.yml?style=for-the-badge&label=RIS_CI&labelColor=06140c&color=0ea5e9" alt="Relational Identity Structure CI" />
+  </a>
   <a href="https://github.com/antofallea?tab=repositories">
     <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fantofallea&query=%24.public_repos&style=for-the-badge&label=Public_Repos&labelColor=06140c&color=00f5d4&logo=github&logoColor=00f5d4" alt="Public Repositories" />
   </a>
@@ -43,6 +46,21 @@
 <p align="center">
   <a href="https://www.tensorblock.co/mcp/servers/github-antofallea-chronoweave-fdc89d42">
     <img src="https://mcp-index.tensorblock.co/v1/servers/github-antofallea-chronoweave-fdc89d42/badge.svg" alt="ChronoWeave — Indexed on TensorBlock MCP Index" />
+  </a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-antofallea-nexus-ai-080f4e0b">
+    <img src="https://mcp-index.tensorblock.co/v1/servers/github-antofallea-nexus-ai-080f4e0b/badge.svg" alt="NEXUS AI — Indexed on TensorBlock MCP Index" />
+  </a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-antofallea-relational-identity-structure-bd857624">
+    <img src="https://mcp-index.tensorblock.co/v1/servers/github-antofallea-relational-identity-structure-bd857624/badge.svg" alt="Relational Identity Structure (RIS) — Indexed on TensorBlock MCP Index" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/TeleAI-UAGI/Awesome-Agent-Memory">
+    <img src="https://img.shields.io/badge/ChronoWeave-Awesome_Agent_Memory_(TeleAI)-00c835?style=for-the-badge&logo=awesomelists&logoColor=00c835&labelColor=06140c" alt="ChronoWeave listed in TeleAI Awesome Agent Memory" />
+  </a>
+  <a href="https://github.com/MigoXLab/awesome-data-quality/pull/53">
+    <img src="https://img.shields.io/badge/RIS-Awesome_Data_Quality_(MigoXLab)-0ea5e9?style=for-the-badge&logo=awesomelists&logoColor=0ea5e9&labelColor=06140c" alt="Relational Identity Structure listed in MigoXLab Awesome Data Quality" />
   </a>
 </p>
 
