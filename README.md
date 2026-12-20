@@ -40,6 +40,12 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://www.tensorblock.co/mcp/servers/github-antofallea-chronoweave-fdc89d42">
+    <img src="https://mcp-index.tensorblock.co/v1/servers/github-antofallea-chronoweave-fdc89d42/badge.svg" alt="ChronoWeave — Indexed on TensorBlock MCP Index" />
+  </a>
+</p>
+
 ---
 
 ### `whoami`
