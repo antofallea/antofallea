@@ -38,6 +38,18 @@
   <a href="https://github.com/antofallea/relational-identity-structure/actions/workflows/ci.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/antofallea/relational-identity-structure/ci.yml?style=for-the-badge&label=RIS_CI&labelColor=06140c&color=0ea5e9" alt="Relational Identity Structure CI" />
   </a>
+  <a href="https://github.com/antofallea/abyss/actions/workflows/checks.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/antofallea/abyss/checks.yml?style=for-the-badge&label=ABYSS_CI&labelColor=06140c&color=7c3aed" alt="ABYSS CI" />
+  </a>
+  <a href="https://github.com/antofallea/rift/actions/workflows/checks.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/antofallea/rift/checks.yml?style=for-the-badge&label=RIFT_CI&labelColor=06140c&color=a855f7" alt="RIFT CI" />
+  </a>
+  <a href="https://github.com/antofallea/parallax/actions/workflows/checks.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/antofallea/parallax/checks.yml?style=for-the-badge&label=PARALLAX_CI&labelColor=06140c&color=f59e0b" alt="PARALLAX CI" />
+  </a>
+  <a href="https://github.com/antofallea/strata/actions/workflows/checks.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/antofallea/strata/checks.yml?style=for-the-badge&label=STRATA_CI&labelColor=06140c&color=38bdf8" alt="STRATA CI" />
+  </a>
   <a href="https://github.com/antofallea?tab=repositories">
     <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fantofallea&query=%24.public_repos&style=for-the-badge&label=Public_Repos&labelColor=06140c&color=00f5d4&logo=github&logoColor=00f5d4" alt="Public Repositories" />
   </a>
@@ -59,8 +71,26 @@
   <a href="https://github.com/TeleAI-UAGI/Awesome-Agent-Memory">
     <img src="https://img.shields.io/badge/ChronoWeave-Awesome_Agent_Memory_(TeleAI)-00c835?style=for-the-badge&logo=awesomelists&logoColor=00c835&labelColor=06140c" alt="ChronoWeave listed in TeleAI Awesome Agent Memory" />
   </a>
+  <a href="https://github.com/tfatykhov/awesome-agent-memory/pull/68">
+    <img src="https://img.shields.io/badge/ChronoWeave-Awesome_Agent_Memory_(tfatykhov)-16a34a?style=for-the-badge&logo=awesomelists&logoColor=16a34a&labelColor=06140c" alt="ChronoWeave listed in tfatykhov awesome-agent-memory" />
+  </a>
   <a href="https://github.com/MigoXLab/awesome-data-quality/pull/53">
     <img src="https://img.shields.io/badge/RIS-Awesome_Data_Quality_(MigoXLab)-0ea5e9?style=for-the-badge&logo=awesomelists&logoColor=0ea5e9&labelColor=06140c" alt="Relational Identity Structure listed in MigoXLab Awesome Data Quality" />
+  </a>
+  <a href="https://github.com/TensorBlock/awesome-mcp-servers/pull/10868">
+    <img src="https://img.shields.io/badge/MCP_Stack-TensorBlock_Awesome_MCP_(3x)-7c3aed?style=for-the-badge&logo=awesomelists&logoColor=a855f7&labelColor=06140c" alt="ChronoWeave, NEXUS AI & RIS listed in TensorBlock awesome-mcp-servers" />
+  </a>
+  <a href="https://github.com/abordage/awesome-mcp/pull/475">
+    <img src="https://img.shields.io/badge/MCP_Stack-abordage_Awesome_MCP_(3x)-0284c7?style=for-the-badge&logo=awesomelists&logoColor=38bdf8&labelColor=06140c" alt="ChronoWeave, NEXUS AI & RIS listed in abordage awesome-mcp" />
+  </a>
+  <a href="https://github.com/AIAnytime/Awesome-MCP-Servers/pull/1310">
+    <img src="https://img.shields.io/badge/MCP_Stack-AIAnytime_Awesome_MCP_(3x)-00ff41?style=for-the-badge&logo=awesomelists&logoColor=00ff41&labelColor=06140c" alt="ChronoWeave, NEXUS AI & RIS listed in AIAnytime Awesome-MCP-Servers" />
+  </a>
+  <a href="https://github.com/mcpHQ/awesome-mcp-servers/pull/1841">
+    <img src="https://img.shields.io/badge/MCP_Stack-mcpHQ_Awesome_MCP_(2x)-f59e0b?style=for-the-badge&logo=awesomelists&logoColor=f59e0b&labelColor=06140c" alt="ChronoWeave & RIS listed in mcpHQ awesome-mcp-servers" />
+  </a>
+  <a href="https://github.com/Sagargupta16/awesome-mcp-servers/pull/1418">
+    <img src="https://img.shields.io/badge/MCP_Stack-Sagargupta16_Awesome_MCP_(3x)-10b981?style=for-the-badge&logo=awesomelists&logoColor=10b981&labelColor=06140c" alt="ChronoWeave, NEXUS AI & RIS listed in Sagargupta16 awesome-mcp-servers" />
   </a>
 </p>
 
@@ -70,7 +100,7 @@
 
 Computer Science student and **full-vertical software & systems engineer** focused on understanding and building computing systems from the ground up — without relying on black boxes.
 
-My open-source work spans **five layers of the stack**: custom **Verilog RISC processor RTL**, **C/Linux System V IPC concurrency**, **KVM/QEMU offensive security & WireGuard self-hosted cloud infrastructure**, **budget-aware AI inference routing (Python/Rust/C++) & auditable RAG / entity-resolution research**, and **interactive 3D WebGL / mobile Flutter / full-stack web applications**.
+My open-source work spans **five layers of the stack**: custom **Verilog RISC processor RTL**, **C/Linux System V IPC concurrency**, **KVM/QEMU offensive security & WireGuard self-hosted cloud infrastructure**, **budget-aware AI inference routing (Python/Rust/C++), exact symbolic possible-world reasoning (ROBDD / minimax planning / SQLite observation journals) & auditable RAG / entity-resolution research**, and **interactive 3D WebGL / mobile Flutter / full-stack web applications**.
 
 ---
 
@@ -78,6 +108,7 @@ My open-source work spans **five layers of the stack**: custom **Verilog RISC pr
 
 | Repository | What It Solves | Quick Try | Stars |
 | :--- | :--- | :--- | :---: |
+| **[ABYSS Stack](https://github.com/antofallea/abyss)** · *([RIFT](https://github.com/antofallea/rift) · [PARALLAX](https://github.com/antofallea/parallax) · [STRATA](https://github.com/antofallea/strata))* | Zero-dependency offline decision workbench & modular symbolic reasoning stack: exact ROBDD possible-world explanations (**RIFT**), adaptive minimax measurement planning (**PARALLAX**), branchable SQLite evidence journals (**STRATA**), stdio **MCP server** & standalone HTML viewer | `git clone https://github.com/antofallea/abyss && open abyss/demo/index.html` | [![Stars](https://img.shields.io/github/stars/antofallea/abyss?style=social)](https://github.com/antofallea/abyss) |
 | **[NEXUS AI](https://github.com/antofallea/nexus-ai)** · *([Releases](https://github.com/antofallea/nexus-ai/releases))* | Budget-aware AI inference gateway & **Rust/Python** constrained router with **ChronoWeave CORTEX**, **FORGE** PyTorch + KV checks, **gRPC + MCP** bridges, React console & reproducible GPU/CPU papers (`−59.8%` tokens, `256 → 16` burst coalescing) | `git clone https://github.com/antofallea/nexus-ai && docker compose up --build -d` | [![Stars](https://img.shields.io/github/stars/antofallea/nexus-ai?style=social)](https://github.com/antofallea/nexus-ai) |
 | **[ChronoWeave](https://github.com/antofallea/ChronoWeave)** · *([Live Playground](https://antofallea.github.io/ChronoWeave/))* | Zero-dependency temporal & evidence-aware vector index + **stdio MCP server** (`chronoweave-mcp`, listed in **[awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/10868)**) + **LangChain retriever** (`0.979 trusted@1`, `0.057 ms p50`, WAL + FAISS) | `pip install git+https://github.com/antofallea/ChronoWeave.git` | [![Stars](https://img.shields.io/github/stars/antofallea/ChronoWeave?style=social)](https://github.com/antofallea/ChronoWeave) |
 | **[VaultCloud](https://github.com/antofallea/vaultcloud)** · *([Site](https://antofallea.github.io/vaultcloud/))* | Lightweight self-hosted personal cloud (FastAPI + SQLite WAL, live `lsblk` disk switching, WireGuard QR VPN, PWA + Flutter) | `docker run -p 8443:8443 ghcr.io/antofallea/vaultcloud:latest` | [![Stars](https://img.shields.io/github/stars/antofallea/vaultcloud?style=social)](https://github.com/antofallea/vaultcloud) |
@@ -93,7 +124,7 @@ Every public repository in this profile targets a distinct layer of modern compu
 ```mermaid
 flowchart TB
     L4["<b>LAYER 4 · 3D Graphics, Mobile &amp; Full-Stack Apps</b><br/>Digital Citadel 3D Portfolio (Three.js + Blender) · VaultCloud (Flutter + PWA) · OraPerOra (React 19 + Java) · Vue 3 + Vuex 4 Store · ELO Bot"]
-    L3["<b>LAYER 3 · AI Inference, Retrieval, Entity Resolution &amp; Data</b><br/>NEXUS AI (Budget-Aware Rust/Python Gateway + FORGE + CORTEX) · ChronoWeave (Time/Evidence Vector Index &amp; MCP Server) · Relational Identity Structure (RIS Benchmark) · Relational DB Modeling"]
+    L3["<b>LAYER 3 · AI Inference, Symbolic Reasoning, Retrieval &amp; Data</b><br/>ABYSS Stack (RIFT ROBDD · PARALLAX Minimax · STRATA SQLite Journals · MCP) · NEXUS AI (Rust/Python Gateway + FORGE + CORTEX) · ChronoWeave (Time/Evidence Vector Index &amp; MCP) · Relational Identity Structure (RIS) · Relational DB"]
     L2["<b>LAYER 2 · Self-Hosted Cloud, VPN &amp; Offensive Security</b><br/>VaultCloud (FastAPI + WireGuard VPN + Dynamic Linux Disk Engine) · CyberDeck Pentest OS (Kali KVM/QEMU + Isolated Lab Net + GNOME 50 HUD)"]
     L1["<b>LAYER 1 · Operating Systems &amp; Concurrency</b><br/>Concurrent Cafeteria Simulation in C (Linux System V Shared Memory, Semaphores, IPC &amp; Overload Stress Harness)"]
     L0["<b>LAYER 0 · Hardware &amp; Processor Architecture</b><br/>RISC-TO Architecture Processor in Verilog (ALU, Control Unit, Register File, Instruction Decode &amp; Datapath)"]
@@ -111,10 +142,14 @@ flowchart TB
 
 ### Selected Engineering Work
 
-#### 1. AI Inference, Retrieval & Research Engineering
+#### 1. AI Inference, Symbolic Reasoning, Retrieval & Research Engineering
 
 | Project | Domain & Architecture | Stack & Verification |
 | :--- | :--- | :--- |
+| **[abyss](https://github.com/antofallea/abyss)** · *([Experiments](https://github.com/antofallea/abyss/blob/main/docs/experiments.md) · [Integrations](https://github.com/antofallea/abyss/blob/main/docs/integrations.md))* | Offline decision workbench for finite Boolean models combining **RIFT**, **PARALLAX**, and **STRATA** with a self-contained HTML viewer (`demo/index.html`), deterministic replay CLI, optional **RIS → ABYSS → ChronoWeave → NEXUS** six-component bridge, and a zero-dependency **stdio MCP server** (`describe_case`, `explore`, `preview_probe`). | `Python 3.11+` · `Zero Core Deps` · `MCP` · `Offline HTML/JS` · `Node 22 Tests` · `GitHub Actions CI` |
+| **[rift](https://github.com/antofallea/rift)** | Exact symbolic reasoning engine compiling finite Boolean hypotheses (up to 160 atoms) into a **reduced ordered binary decision diagram (ROBDD)** for exact world counts, globally nearest opposing witness pairs by Hamming distance, and single-rule-irreducible explanation cores. Verified against exhaustive truth tables across 300 generated cases. | `Python 3.11+` · `Zero Core Deps` · `ROBDD` · `Formal Explanations` · `unittest` · `GitHub Actions CI` |
+| **[parallax](https://github.com/antofallea/parallax)** | Adaptive **minimax measurement planner** over RIFT possible worlds with explicit integer cost budgets (`cost(p) + max(V(S ∩ p), V(S ∩ ¬p))`). Guarantees budget bounds across every feasible path (`3` adaptive vs `5` fixed credits on Echo) or certifies unobservability with opposing witnesses; exhaustively verified on all 256 3-bit truth tables. | `Python 3.11+` · `RIFT` · `Minimax Planning` · `Decision Trees` · `unittest` · `GitHub Actions CI` |
+| **[strata](https://github.com/antofallea/strata)** | Branchable **SQLite** observation journal with immutable revisions, ancestry-checked evidence retractions, optimistic concurrency (`expected` revision / `StaleRevision` guards), and snapshot diffs (`added`/`removed` active observations). | `Python 3.11+` · `Zero Core Deps` · `SQLite` · `Immutable Revisions` · `doctest + unittest` · `GitHub Actions CI` |
 | **[nexus-ai](https://github.com/antofallea/nexus-ai)** · *([CPU Report](https://github.com/antofallea/nexus-ai/blob/main/paper/nexus-ai.pdf) · [GPU Report](https://github.com/antofallea/nexus-ai/blob/main/paper/validation.pdf))* | Budget-aware AI inference gateway that chooses a model and context budget **before spending tokens**, comparing routes on predicted cost, latency, quality, and locality with explainable `/v1/plan` preflights and hard rejections. Integrates a **Rust/Python constrained router**, **CORTEX** (ChronoWeave evidence retrieval & excerpt packing), **FORGE** (local PyTorch generation with KV-cache estimation & CUDA memory prechecks), **SWARM** draft/critique review, in-flight request coalescing (`256 → 16` GPU calls on identical HTTP bursts), **Python SDK / gRPC / stdio MCP** adapters, React console, and **BenchLab** reproducible CPU & RTX 4050 GPU studies (`31,313` vs `77,869` tokens, `−59.8%` vs expanded context). | `Python` · `Rust` · `C++17` · `FastAPI` · `PyTorch` · `React` · `gRPC` · `MCP` · `Docker / K8s (kind)` · `Prometheus / Grafana` · `GitHub Actions CI` |
 | **[ChronoWeave](https://github.com/antofallea/ChronoWeave)** · *([awesome-mcp-servers #10868](https://github.com/TensorBlock/awesome-mcp-servers/pull/10868))* | Pluggable vector index for RAG, agent memory, and continual systems where cosine similarity alone is insufficient. Ranks normalized embeddings with explicit, auditable scoring across **semantic similarity, temporal freshness, source-aware evidence, and corroboration strength** (`0.979 trusted@1`, `0.057 ms p50`, `31.6×` speedup vs exact scan on synthetic N=8,000 benchmark). Ships with a zero-dependency **stdio MCP server** (`chronoweave-mcp`, officially merged into `TensorBlock/awesome-mcp-servers`), a **LangChain retriever**, and an interactive playground. | `Python` · `Zero Core Deps` · `MCP` · `LangChain` · `FAISS` · `unittest` · `GitHub Actions CI` · Paper & `CITATION.cff` |
 | **[relational-identity-structure](https://github.com/antofallea/relational-identity-structure)** | Research prototype representing entity identity via relational signatures for entity resolution. Includes fully runnable benchmarks, raw outputs, and a strictly audited paper (`DBLP-ACM` **0.991 F1**, `Amazon-Google`, `Abt-Buy`) with transparent withdrawal of non-reproducible earlier claims. | `Python` · `Entity Resolution` · `Reproducible Benchmarks` · `Scientific Auditability` |
@@ -150,7 +185,7 @@ flowchart TB
 | Domain | Technologies |
 | :--- | :--- |
 | **Systems & Low-Level** | ![C](https://img.shields.io/badge/C-00ff41?style=flat-square&logo=c&logoColor=020a04) ![C++17](https://img.shields.io/badge/C%2B%2B17-00c835?style=flat-square&logo=cplusplus&logoColor=020a04) ![Rust](https://img.shields.io/badge/Rust-f59e0b?style=flat-square&logo=rust&logoColor=020a04) ![Verilog](https://img.shields.io/badge/Verilog_HDL-00f5d4?style=flat-square&logoColor=020a04) ![Linux](https://img.shields.io/badge/Linux_IPC_%26_Kernel-06140c?style=flat-square&logo=linux&logoColor=00ff41) ![Bash](https://img.shields.io/badge/Bash-06140c?style=flat-square&logo=gnubash&logoColor=00ff41) ![Make](https://img.shields.io/badge/Makefile-06140c?style=flat-square&logo=gnu&logoColor=00f5d4) |
-| **AI, Retrieval & Data** | ![Python](https://img.shields.io/badge/Python-00ff41?style=flat-square&logo=python&logoColor=020a04) ![PyTorch](https://img.shields.io/badge/PyTorch-06140c?style=flat-square&logo=pytorch&logoColor=f59e0b) ![MCP](https://img.shields.io/badge/MCP_%26_gRPC-06140c?style=flat-square&logoColor=00ff41) ![Vector Search](https://img.shields.io/badge/Vector_Retrieval_%26_RAG-06140c?style=flat-square&logoColor=00f5d4) ![Entity Resolution](https://img.shields.io/badge/Entity_Resolution-06140c?style=flat-square&logoColor=00ff41) ![SQL](https://img.shields.io/badge/Relational_DB_%26_SQL-06140c?style=flat-square&logo=postgresql&logoColor=00f5d4) |
+| **AI, Retrieval & Data** | ![Python](https://img.shields.io/badge/Python-00ff41?style=flat-square&logo=python&logoColor=020a04) ![PyTorch](https://img.shields.io/badge/PyTorch-06140c?style=flat-square&logo=pytorch&logoColor=f59e0b) ![MCP](https://img.shields.io/badge/MCP_%26_gRPC-06140c?style=flat-square&logoColor=00ff41) ![Symbolic Logic](https://img.shields.io/badge/ROBDD_%26_Minimax_Planning-06140c?style=flat-square&logoColor=a855f7) ![Vector Search](https://img.shields.io/badge/Vector_Retrieval_%26_RAG-06140c?style=flat-square&logoColor=00f5d4) ![Entity Resolution](https://img.shields.io/badge/Entity_Resolution-06140c?style=flat-square&logoColor=00ff41) ![SQL](https://img.shields.io/badge/PostgreSQL_%26_SQLite-06140c?style=flat-square&logo=postgresql&logoColor=00f5d4) |
 | **Cloud, Security & Virtualization** | ![FastAPI](https://img.shields.io/badge/FastAPI-00ff41?style=flat-square&logo=fastapi&logoColor=020a04) ![WireGuard](https://img.shields.io/badge/WireGuard_VPN-38bdf8?style=flat-square&logo=wireguard&logoColor=020a04) ![KVM/QEMU](https://img.shields.io/badge/KVM_%2F_QEMU_%2F_libvirt-00c835?style=flat-square&logo=qemu&logoColor=020a04) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-06140c?style=flat-square&logo=kalilinux&logoColor=00f5d4) ![Flutter](https://img.shields.io/badge/Flutter-06140c?style=flat-square&logo=flutter&logoColor=38bdf8) ![Docker](https://img.shields.io/badge/Docker-06140c?style=flat-square&logo=docker&logoColor=00f5d4) ![Kubernetes](https://img.shields.io/badge/Kubernetes-06140c?style=flat-square&logo=kubernetes&logoColor=38bdf8) ![Prometheus](https://img.shields.io/badge/Prometheus_%26_Grafana-06140c?style=flat-square&logo=prometheus&logoColor=f59e0b) |
 | **Full-Stack & 3D Web** | ![TypeScript](https://img.shields.io/badge/TypeScript-00f5d4?style=flat-square&logo=typescript&logoColor=020a04) ![JavaScript](https://img.shields.io/badge/JavaScript-06140c?style=flat-square&logo=javascript&logoColor=00ff41) ![React](https://img.shields.io/badge/React_19-06140c?style=flat-square&logo=react&logoColor=00f5d4) ![Vue](https://img.shields.io/badge/Vue_3_%2F_Vuex_4-06140c?style=flat-square&logo=vuedotjs&logoColor=00ff41) ![Java](https://img.shields.io/badge/Java-06140c?style=flat-square&logo=openjdk&logoColor=00ff41) ![Three.js](https://img.shields.io/badge/Three.js_%2F_GLSL-06140c?style=flat-square&logo=threedotjs&logoColor=00ff41) ![Blender](https://img.shields.io/badge/Blender_Python-06140c?style=flat-square&logo=blender&logoColor=00f5d4) ![Vite](https://img.shields.io/badge/Vite-06140c?style=flat-square&logo=vite&logoColor=00f5d4) |
 | **Engineering & Quality** | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions_CI-06140c?style=flat-square&logo=githubactions&logoColor=00ff41) ![Git](https://img.shields.io/badge/Git-06140c?style=flat-square&logo=git&logoColor=00f5d4) ![GTK4](https://img.shields.io/badge/GTK4_%2F_Cairo-06140c?style=flat-square&logo=gnome&logoColor=00ff41) ![VS Code](https://img.shields.io/badge/VS_Code-06140c?style=flat-square&logo=visualstudiocode&logoColor=00f5d4) |
