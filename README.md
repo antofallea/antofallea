@@ -62,6 +62,9 @@
 </p>
 
 <p align="center">
+  <a href="https://www.tensorblock.co/mcp/servers/github-antofallea-meridian-2f262477">
+    <img src="https://mcp-index.tensorblock.co/v1/servers/github-antofallea-meridian-2f262477/badge.svg" alt="MERIDIAN — Indexed on TensorBlock MCP Index" />
+  </a>
   <a href="https://www.tensorblock.co/mcp/servers/github-antofallea-chronoweave-fdc89d42">
     <img src="https://mcp-index.tensorblock.co/v1/servers/github-antofallea-chronoweave-fdc89d42/badge.svg" alt="ChronoWeave — Indexed on TensorBlock MCP Index" />
   </a>
@@ -83,11 +86,11 @@
   <a href="https://github.com/MigoXLab/awesome-data-quality/pull/53">
     <img src="https://img.shields.io/badge/RIS-Awesome_Data_Quality_(MigoXLab)-0ea5e9?style=for-the-badge&logo=awesomelists&logoColor=0ea5e9&labelColor=06140c" alt="Relational Identity Structure listed in MigoXLab Awesome Data Quality" />
   </a>
-  <a href="https://github.com/TensorBlock/awesome-mcp-servers/pull/10868">
-    <img src="https://img.shields.io/badge/MCP_Stack-TensorBlock_Awesome_MCP_(3x)-7c3aed?style=for-the-badge&logo=awesomelists&logoColor=a855f7&labelColor=06140c" alt="ChronoWeave, NEXUS AI & RIS listed in TensorBlock awesome-mcp-servers" />
+  <a href="https://github.com/TensorBlock/awesome-mcp-servers/pull/12455">
+    <img src="https://img.shields.io/badge/MCP_Stack-TensorBlock_Awesome_MCP_(4x)-7c3aed?style=for-the-badge&logo=awesomelists&logoColor=a855f7&labelColor=06140c" alt="MERIDIAN, ChronoWeave, NEXUS AI & RIS listed in TensorBlock awesome-mcp-servers" />
   </a>
-  <a href="https://github.com/abordage/awesome-mcp/pull/475">
-    <img src="https://img.shields.io/badge/MCP_Stack-abordage_Awesome_MCP_(3x)-0284c7?style=for-the-badge&logo=awesomelists&logoColor=38bdf8&labelColor=06140c" alt="ChronoWeave, NEXUS AI & RIS listed in abordage awesome-mcp" />
+  <a href="https://github.com/abordage/awesome-mcp/pull/526">
+    <img src="https://img.shields.io/badge/MCP_Stack-abordage_Awesome_MCP_(4x)-0284c7?style=for-the-badge&logo=awesomelists&logoColor=38bdf8&labelColor=06140c" alt="MERIDIAN, ChronoWeave, NEXUS AI & RIS listed in abordage awesome-mcp" />
   </a>
   <a href="https://github.com/AIAnytime/Awesome-MCP-Servers/pull/1310">
     <img src="https://img.shields.io/badge/MCP_Stack-AIAnytime_Awesome_MCP_(3x)-00ff41?style=for-the-badge&logo=awesomelists&logoColor=00ff41&labelColor=06140c" alt="ChronoWeave, NEXUS AI & RIS listed in AIAnytime Awesome-MCP-Servers" />
@@ -95,8 +98,8 @@
   <a href="https://github.com/mcpHQ/awesome-mcp-servers/pull/1841">
     <img src="https://img.shields.io/badge/MCP_Stack-mcpHQ_Awesome_MCP_(2x)-f59e0b?style=for-the-badge&logo=awesomelists&logoColor=f59e0b&labelColor=06140c" alt="ChronoWeave & RIS listed in mcpHQ awesome-mcp-servers" />
   </a>
-  <a href="https://github.com/Sagargupta16/awesome-mcp-servers/pull/1418">
-    <img src="https://img.shields.io/badge/MCP_Stack-Sagargupta16_Awesome_MCP_(3x)-10b981?style=for-the-badge&logo=awesomelists&logoColor=10b981&labelColor=06140c" alt="ChronoWeave, NEXUS AI & RIS listed in Sagargupta16 awesome-mcp-servers" />
+  <a href="https://github.com/Sagargupta16/awesome-mcp-servers/pull/1821">
+    <img src="https://img.shields.io/badge/MCP_Stack-Sagargupta16_Awesome_MCP_(4x)-10b981?style=for-the-badge&logo=awesomelists&logoColor=10b981&labelColor=06140c" alt="MERIDIAN, ChronoWeave, NEXUS AI & RIS listed in Sagargupta16 awesome-mcp-servers" />
   </a>
 </p>
 
