@@ -14,6 +14,9 @@
   <a href="https://github.com/antofallea?tab=repositories">
     <img src="https://img.shields.io/badge/Focus-Full--Vertical_Systems_%26_AI-00f5d4?style=for-the-badge&logo=linux&logoColor=020a04&labelColor=06140c" alt="Focus" />
   </a>
+  <a href="https://github.com/antofallea/meridian">
+    <img src="https://img.shields.io/badge/AI_Kernel-MERIDIAN_12_Engines_%2B_Lean_4-a855f7?style=for-the-badge&logo=python&logoColor=020a04&labelColor=06140c" alt="MERIDIAN + AXIOM" />
+  </a>
   <a href="https://github.com/antofallea/vaultcloud">
     <img src="https://img.shields.io/badge/Cloud-VaultCloud_WireGuard_VPN-38bdf8?style=for-the-badge&logo=wireguard&logoColor=020a04&labelColor=06140c" alt="VaultCloud" />
   </a>
@@ -77,6 +80,9 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/TensorBlock/awesome-mcp-servers/pull/12455">
+    <img src="https://img.shields.io/badge/MERIDIAN-Awesome_MCP_Directories_(3x)-a855f7?style=for-the-badge&logo=awesomelists&logoColor=a855f7&labelColor=06140c" alt="MERIDIAN listed in TensorBlock, abordage & Sagargupta16 Awesome MCP directories" />
+  </a>
   <a href="https://github.com/TeleAI-UAGI/Awesome-Agent-Memory">
     <img src="https://img.shields.io/badge/ChronoWeave-Awesome_Agent_Memory_(TeleAI)-00c835?style=for-the-badge&logo=awesomelists&logoColor=00c835&labelColor=06140c" alt="ChronoWeave listed in TeleAI Awesome Agent Memory" />
   </a>
